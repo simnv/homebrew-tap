@@ -1,25 +1,25 @@
 class Sect < Formula
   desc "Cisco-style `section` filter for text, JSON, YAML, TOML and XML"
   homepage "https://github.com/simnv/sect"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/simnv/sect/releases/download/v0.2.0/sect-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "0b8aabee3821c2524d6c1f9b40382e1d97e0727a2bd30da280ff9451338a1f49"
+      url "https://github.com/simnv/sect/releases/download/v0.2.1/sect-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "dcb64cbc19fb616dde70940daa95242e45ff10c9cfc72f9949b021900b354a54"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/simnv/sect/releases/download/v0.2.0/sect-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "ee0e5f69b4a844610de2eaa221d319841a44d552389f1b70a0fce853f109d00d"
+      url "https://github.com/simnv/sect/releases/download/v0.2.1/sect-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "a73b39660180fba715d93ebfc50f22ef0d21bcf06183999f9a857407c6eec70f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/simnv/sect/releases/download/v0.2.0/sect-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "dcf42376880ba6a507e224a580ebf6c2c9b92ac2397f70672ee4b5aa03871c4f"
+      url "https://github.com/simnv/sect/releases/download/v0.2.1/sect-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "2c74b9be0a81d0184c0c72249ebf9311a2aae5fb4a30dba45b95ed5084ada312"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/simnv/sect/releases/download/v0.2.0/sect-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "5405475c63eb4ff668d01b0311ac2c70016e6aed36cc262fd2191b263c42bf2a"
+      url "https://github.com/simnv/sect/releases/download/v0.2.1/sect-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "db473d7aaca53bada9842d977dcac478f691759b34e97f295e09e2910becba1a"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
